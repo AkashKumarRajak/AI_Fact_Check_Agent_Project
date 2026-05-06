@@ -1,0 +1,9 @@
+
+streamlit
+pdfplumber
+duckduckgo-search
+sentence-transformers
+torch
+pandas
+beautifulsoup4
+requests
